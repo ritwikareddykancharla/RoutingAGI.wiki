@@ -170,7 +170,7 @@ Classical optimization, heuristics, NCO, and GNNs each solve parts of the routin
 
 ---
 
-# 🔎 References (All Verified Links)
+# 🔎 References
 
 ### Classical Optimization & Routing  
 <a id="ref1"></a>**[1]** Applegate et al. (2006). *The Traveling Salesman Problem: A Computational Study.*  
