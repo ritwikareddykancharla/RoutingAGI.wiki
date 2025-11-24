@@ -37,8 +37,6 @@ Use this dashboard to explore the entire wiki:
 * **📅 Roadmap**
 * **✍️ Papers & Research Notes**
 
-(You’ll fill these pages as you build the project.)
-
 ---
 
 # 🎯 **Vision**
@@ -72,8 +70,6 @@ RoutingAGI is composed of the following major modules:
 * **Evaluation Suite**
   TSP, CVRP, MM network instances, MILP comparisons
 
-(A full architectural deep dive will be on the separate “Architecture” page.)
-
 ---
 
 # 📦 **Repository Structure**
@@ -96,33 +92,6 @@ RoutingAGI/
   └── README.md
 ```
 
----
-
-# 📊 **Progress Tracker**
-
-(Just like a Notion board.)
-
-### ✅ Done
-
-* Repo scaffold
-* Base model class
-* Initial notebooks plan
-
-### 🟨 In Progress
-
-* Graph encoder
-* Spatial transformer design
-* MILP surrogate setup
-
-### ⬜ Upcoming
-
-* MoE + routing experts
-* RL fine-tuning
-* 3D UMAP + activation visualizations
-* Benchmarking vs MILP
-
----
-
 # 🔭 **Research Direction**
 
 RoutingAGI explores multiple research questions:
@@ -132,19 +101,6 @@ RoutingAGI explores multiple research questions:
 * MoE for routing sub-domains
 * Scaling spatial reasoning models
 * Mechanistic interpretability for combinatorial search
-
----
-
-# 🗓️ **Roadmap (Preview)**
-
-A full roadmap page will go deeper, but here’s a snapshot:
-
-* **Phase 1:** Core model (LRM)
-* **Phase 2:** Synthetic data + pretraining
-* **Phase 3:** MILP comparison benchmarks
-* **Phase 4:** RL fine-tuning
-* **Phase 5:** Visualizations (3D UMAP, attention lens)
-* **Phase 6:** ICML/NeurIPS paper + open-source release
 
 ---
 
@@ -162,5 +118,3 @@ This wiki will evolve as the project evolves.
 Feel free to explore, contribute, or follow the research journey! 🚀💗
 
 ---
-
-Bestie if you want, I can also generate **all the other wiki sub-pages** so your whole wiki looks Notion-perfect.
