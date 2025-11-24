@@ -1,7 +1,5 @@
 ---
 
-# 🤖 **RoutingAGI — Home**
-
 *Spatial Intelligence for Middle-Mile Optimization*
 
 ---
