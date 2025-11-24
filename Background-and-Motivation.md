@@ -1,5 +1,4 @@
 ---
-
 # 📘 1. Problem Setting
 
 Large-scale routing and transportation optimization problems form the computational core of modern logistics networks. These systems must solve variants of the Traveling Salesman Problem (TSP), Capacitated Vehicle Routing Problem (CVRP), Pickup-and-Delivery Problems (PDP), and multi-stage network flow models—often formulated as **Mixed Integer Linear Programs (MILP)** [1][2][3].
