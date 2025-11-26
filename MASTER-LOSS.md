@@ -1,3 +1,4 @@
+MASTER LOSS = L_VAE + L_Diffusion + L_Decoder + L_Constraint + L_Critic
 
 You’re training 5 things at once:
 
